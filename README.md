@@ -4,7 +4,7 @@ Information Engineering student at Universitas Gadjah Mada (Sleman, DIY). My mai
 
 [LinkedIn](https://www.linkedin.com/in/hmdibrahim/) ·
 [Instagram](https://www.instagram.com/ibrr.hmm/) ·
-[Portfolio](https://github.com/ibrahim119920/portfolio-website)
+[Portfolio](https://michiportfolio.vercel.app)
 
 ## Main projects
 
